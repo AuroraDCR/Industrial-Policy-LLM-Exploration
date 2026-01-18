@@ -21,7 +21,7 @@ import os
 
 print("环境安装完毕，准备工作开始...")
 # 2. 数据清洗与格式化
-# 上传你的 Excel 文件
+# 上传 Excel 文件
 # from google.colab import files
 # uploaded = files.upload()
 filename = "traindatabase_final.xlsx" 
@@ -52,7 +52,7 @@ with open(jsonl_file, "w", encoding="utf-8") as f:
 
 print(f"数据处理完成，已保存为 {jsonl_file}")
 # 3. 模型与 Tokenizer 加载
-model_id = "Qwen3-8B"
+model_id = "Qwen/Qwen3-8B"
 
 # 量化配置 (显存优化核心)
 bnb_config = BitsAndBytesConfig(
