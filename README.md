@@ -7,13 +7,11 @@
 
 ## 技术方案: Engineering (LoRA Fine-tuning)
 本项目采用 **LoRA (Low-Rank Adaptation)** 高效微调技术，在消费级显卡/Colab 环境下实现了对 8B 参数模型的知识注入。
-### 1. 技术栈 (Tech Stack)
+### 技术栈 (Tech Stack)
 - **Base Model**: Qwen/Qwen3-8B (Base)
 - **Method**: LoRA (Low-Rank Adaptation)
 - **Training Objective**: Causal Language Modeling (CLM) / 续写任务
 - **Data**: 真实的工业用地政策文本语料库 (清洗后)
-### 2. 核心成果：A/B 对比测试 (Performance)
-我们构建了专用的测试集，对比了 **基准模型 (Base)** 与 **微调模型 (Ours)** 在同一 Prompt 下的续写表现。测试维度主要包括核心定义、处置措施和公文结构。[Model Comparison](./01_lora_finetune_lab/performance_comparison.png)
 ---
 ## 文件夹说明 (Directory Structure)
 * `README.md`: 项目说明文档
