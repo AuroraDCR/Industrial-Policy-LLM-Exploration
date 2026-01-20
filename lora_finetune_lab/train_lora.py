@@ -1,6 +1,6 @@
 # 1. 安装必要的库 (针对 Colab 环境)
 # qwen 通常需要较新的 transformers
-#!pip install -U transformers>=4.37.0 peft accelerate bitsandbytes datasets
+#!pip install -U transformers>=4.51.0 peft accelerate bitsandbytes datasets
 #!pip install -U pandas openpyxl # 处理 Excel 需要
 
 import torch
